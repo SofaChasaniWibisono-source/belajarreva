@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103b76">
+  <meta name="description" content="Masuk ke ruang belajar CPNS Reva.">
+  <title>Masuk | Reva CPNS Classroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <script type="module" src="js/auth.js?v=3"></script>
+</head>
+<body class="auth-page">
+  <main class="auth-shell" data-page="login">
+    <section class="auth-brand-panel">
+      <a class="brand brand-light" href="index.html"><span class="brand-mark">R</span><span class="brand-name">REVA <small>CPNS CLASSROOM</small></span></a>
+      <div class="auth-brand-message"><p class="eyebrow">LANGKAH KECIL, CITA-CITA BESAR</p><h1>Semangat belajar, Reva. Kamu semakin dekat.</h1><p>Setiap bab yang kamu selesaikan adalah bukti bahwa kamu mampu.</p><span class="auth-heart" aria-hidden="true">♥</span></div>
+      <p class="auth-brand-footer">Ruang belajar pribadi Reva <span>♥</span></p>
+    </section>
+    <section class="auth-form-panel" aria-labelledby="authTitle">
+      <div class="auth-form-wrap">
+        <p class="eyebrow eyebrow-dark" id="authEyebrow">AKUN DI PERANGKAT INI</p>
+        <h2 id="authTitle">Buat ruang belajarmu</h2>
+        <p class="auth-description" id="authDescription">Buat akun lokal agar progres Reva tersimpan di browser ini.</p>
+        <form id="authForm" novalidate>
+          <label class="auth-label" for="authEmail">Email</label>
+          <input class="auth-input" id="authEmail" name="email" type="email" value="revacantik@gmail.com" autocomplete="username" required>
+          <label class="auth-label" for="authPassword">Kata sandi</label>
+          <input class="auth-input" id="authPassword" name="password" type="password" minlength="8" autocomplete="new-password" required>
+          <div id="confirmPasswordRow">
+            <label class="auth-label" for="authConfirmPassword">Ulangi kata sandi</label>
+            <input class="auth-input" id="authConfirmPassword" name="confirmPassword" type="password" minlength="8" autocomplete="new-password" required>
+          </div>
+          <p class="auth-alert" id="authAlert" role="alert" aria-live="polite"></p>
+          <button class="button button-primary auth-submit" id="authSubmit" type="submit">Buat akun lokal</button>
+        </form>
+        <button class="auth-mode-switch" id="authModeSwitch" type="button">Sudah punya akun di perangkat ini? Masuk</button>
+        <p class="auth-local-note"><span aria-hidden="true">⌂</span> Akun dan riwayat hanya tersimpan di browser/perangkat ini. Jangan gunakan kata sandi penting yang dipakai di layanan lain.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

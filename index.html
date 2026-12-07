@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#103b76">
+	<meta name="description" content="Dashboard belajar CPNS Reva: pantau bab, nilai, dan kesiapan simulasi CAT BKN.">
+	<title>Belajar CPNS Reva | Dashboard</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/style.css?v=2">
+	<script type="module" src="js/app.js?v=3"></script>
+</head>
+<body class="app-page">
+	<header class="site-header">
+		<a class="brand" href="index.html" aria-label="Reva CPNS, beranda">
+			<span class="brand-mark">R</span>
+			<span class="brand-name">REVA <small>CPNS CLASSROOM</small></span>
+		</a>
+		<nav class="site-nav" aria-label="Navigasi utama">
+			<a class="nav-link is-active" href="index.html">Dashboard</a>
+			<a class="nav-link" href="belajar.html">Ruang belajar</a>
+			<a class="nav-link" href="tryout.html">Simulasi CAT</a>
+		</nav>
+		<div class="header-user"><span class="online-dot"></span><span data-user-label>Reva</span><span class="avatar avatar-small">R</span><button class="logout-button" data-logout type="button">Keluar</button></div>
+	</header>
+
+	<main class="dashboard-shell" data-page="dashboard">
+		<section class="dashboard-hero">
+			<div class="hero-copy">
+				<p class="eyebrow"><span class="eyebrow-line"></span> RUANG BELAJAR PRIBADIMU</p>
+				<h1>Semangat Belajar Calon ASN-ku, Reva! <span class="heart-mark" aria-label="cinta">♥</span></h1>
+				<p class="hero-subtitle">Sedikit demi sedikit, kamu makin dekat dengan tujuan besar itu. Aku selalu ada di tim pendukungmu.</p>
+				<a class="button button-white" href="belajar.html">Lanjutkan belajar <span aria-hidden="true">→</span></a>
+			</div>
+			<div class="hero-progress" aria-label="Progress kelulusan keseluruhan">
+				<div class="hero-progress-top"><span>PROGRESS KELULUSAN</span><span class="hero-spark" aria-hidden="true">✦</span></div>
+				<div class="progress-number"><strong data-overall-percent>0%</strong><span>materi lulus KKM</span></div>
+				<div class="progress-track progress-track-light"><span data-overall-bar></span></div>
+				<p><span data-overall-count>0 dari 16 bab lulus</span><span class="tiny-heart">♥</span></p>
+			</div>
+		</section>
+
+		<section class="section-block" aria-labelledby="classes-title">
+			<div class="section-heading">
+				<div><p class="eyebrow eyebrow-dark">KELAS UTAMA</p><h2 id="classes-title">Perjalanan belajar Reva</h2></div>
+				<span class="section-note">16 bab untuk ditaklukkan, satu langkah setiap hari.</span>
+			</div>
+			<div class="course-grid">
+				<article class="course-card course-twk" data-course-card="twk">
+					<div class="course-topline"><span class="course-code">01 / KEBANGSAAN</span><span class="course-symbol" aria-hidden="true">◈</span></div>
+					<h3>TWK</h3><p class="course-name">Tes Wawasan Kebangsaan</p>
+					<div class="course-progress-row"><strong data-course-count>0 / 5 Bab Lulus</strong><span data-course-percent>0%</span></div>
+					<div class="progress-track"><span data-course-bar></span></div>
+					<a class="text-link" data-course-link href="belajar.html?kategori=twk">Buka kelas <span aria-hidden="true">→</span></a>
+				</article>
+				<article class="course-card course-tiu" data-course-card="tiu">
+					<div class="course-topline"><span class="course-code">02 / PENALARAN</span><span class="course-symbol" aria-hidden="true">⌁</span></div>
+					<h3>TIU</h3><p class="course-name">Tes Intelegensia Umum</p>
+					<div class="course-progress-row"><strong data-course-count>0 / 5 Bab Lulus</strong><span data-course-percent>0%</span></div>
+					<div class="progress-track"><span data-course-bar></span></div>
+					<a class="text-link" data-course-link href="belajar.html?kategori=tiu">Buka kelas <span aria-hidden="true">→</span></a>
+				</article>
+				<article class="course-card course-tkp" data-course-card="tkp">
+					<div class="course-topline"><span class="course-code">03 / KARAKTER</span><span class="course-symbol" aria-hidden="true">✳</span></div>
+					<h3>TKP</h3><p class="course-name">Tes Karakteristik Pribadi</p>
+					<div class="course-progress-row"><strong data-course-count>0 / 6 Bab Lulus</strong><span data-course-percent>0%</span></div>
+					<div class="progress-track"><span data-course-bar></span></div>
+					<a class="text-link" data-course-link href="belajar.html?kategori=tkp">Buka kelas <span aria-hidden="true">→</span></a>
+				</article>
+			</div>
+		</section>
+
+		<section class="section-block simulation-section" aria-labelledby="simulation-title">
+			<div class="section-heading">
+				<div><p class="eyebrow eyebrow-dark">LANGKAH BERIKUTNYA</p><h2 id="simulation-title">Daftar Simulasi CAT BKN</h2></div>
+				<span class="section-note">Uji kesiapanmu dalam suasana seperti hari ujian.</span>
+			</div>
+			<article class="simulation-card" data-simulation-card>
+				<div class="simulation-icon" data-simulation-icon aria-hidden="true">⌑</div>
+				<div class="simulation-copy">
+					<div class="simulation-status" data-simulation-status><span class="status-lock" aria-hidden="true">●</span> TERKUNCI</div>
+					<h3>Simulasi CAT SKD CPNS</h3>
+					<p>110 soal <span>•</span> 100 menit <span>•</span> TWK, TIU &amp; TKP</p>
+					<div class="gate-progress"><span data-gate-progress>0 dari 16 bab lulus</span><span class="gate-track"><span data-gate-bar></span></span></div>
+				</div>
+				<button class="button button-primary simulation-action" data-simulation-action type="button" disabled aria-disabled="true">Selesaikan semua bab</button>
+				<span class="unlock-ribbon" data-unlock-ribbon hidden>Siap melangkah!</span>
+			</article>
+		</section>
+
+		<section class="section-block history-section" aria-labelledby="history-title">
+			<div class="section-heading">
+				<div><p class="eyebrow eyebrow-dark">CATATAN PERJALANAN</p><h2 id="history-title">Riwayat simulasi CAT</h2></div>
+				<span class="section-note">Hasil ujian Reva tersimpan di akun lokal ini.</span>
+			</div>
+			<div class="history-list" data-history-list><p class="history-empty">Belum ada simulasi selesai. Nanti hasilnya muncul di sini, ya.</p></div>
+		</section>
+
+		<section class="dashboard-footer-band" aria-label="Catatan belajar">
+			<span class="footer-mark" aria-hidden="true">♥</span>
+			<p>Belajar bukan tentang siapa yang paling cepat. Yang penting, kamu terus bergerak maju, Reva.</p>
+			<span class="footer-signature">— selalu di sisimu</span>
+		</section>
+		<p class="data-status" data-dashboard-status role="status" aria-live="polite"></p>
+	</main>
+	<footer class="site-footer"><span>REVA CPNS CLASSROOM</span><span>Dibuat dengan bangga dan banyak cinta <span class="tiny-heart">♥</span></span></footer>
+</body>
+</html>

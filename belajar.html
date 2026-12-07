@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#103b76">
+	<meta name="description" content="Ruang belajar dan kuis bab persiapan CPNS Reva.">
+	<title>Ruang Belajar | Reva CPNS</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/style.css?v=2">
+	<script type="module" src="js/app.js?v=3"></script>
+</head>
+<body class="app-page">
+	<header class="site-header">
+		<a class="brand" href="index.html" aria-label="Reva CPNS, beranda"><span class="brand-mark">R</span><span class="brand-name">REVA <small>CPNS CLASSROOM</small></span></a>
+		<nav class="site-nav" aria-label="Navigasi utama">
+			<a class="nav-link" href="index.html">Dashboard</a><a class="nav-link is-active" href="belajar.html">Ruang belajar</a><a class="nav-link" href="tryout.html">Simulasi CAT</a>
+		</nav>
+		<div class="header-user"><span class="online-dot"></span><span data-user-label>Reva</span><span class="avatar avatar-small">R</span><button class="logout-button" data-logout type="button">Keluar</button></div>
+	</header>
+
+	<main class="classroom-shell" data-page="classroom">
+		<div class="classroom-topline">
+			<div><p class="eyebrow eyebrow-dark">CLASSROOM / CPNS SKD</p><h1>Ruang belajar</h1></div>
+			<button class="button button-outline module-toggle" id="moduleToggle" type="button" aria-controls="moduleSidebar" aria-expanded="false"><span aria-hidden="true">☷</span> Daftar Modul</button>
+		</div>
+		<div class="module-overlay" id="moduleOverlay" hidden></div>
+		<div class="classroom-layout">
+			<aside class="module-sidebar" id="moduleSidebar" aria-label="Daftar modul">
+				<div class="sidebar-heading"><div><span class="sidebar-kicker">KURIKULUM</span><h2>Daftar modul</h2></div><button class="icon-button sidebar-close" id="moduleClose" type="button" aria-label="Tutup daftar modul">×</button></div>
+				<p class="sidebar-progress-label"><span data-module-progress>0 / 16 lulus</span><span data-module-percent>0%</span></p>
+				<div class="progress-track sidebar-progress"><span data-module-bar></span></div>
+				<div class="module-list" id="moduleList" aria-live="polite"><p class="loading-copy">Menyiapkan modul Reva…</p></div>
+				<a class="sidebar-back" href="index.html"><span aria-hidden="true">←</span> Kembali ke dashboard</a>
+			</aside>
+
+			<article class="lesson-panel">
+				<div class="lesson-toolbar">
+					<div class="breadcrumb"><a href="index.html">Dashboard</a><span>/</span><span data-current-category>TWK</span></div>
+					<span class="lesson-read-time" data-read-time>— menit</span>
+				</div>
+				<div class="lesson-heading"><div><p class="eyebrow eyebrow-dark" data-lesson-kicker>MODUL 01</p><h2 data-current-title>Memuat materi…</h2></div><span class="lesson-status" data-lesson-status>Belum lulus</span></div>
+				<div class="lesson-content" id="lessonContent" aria-live="polite"><p class="loading-copy">Materi Reva sedang disiapkan.</p></div>
+				<div class="lesson-endcap"><span class="endcap-heart" aria-hidden="true">♥</span><span>Sudah siap menguji pemahamanmu?</span></div>
+				<div class="lesson-actions"><button class="button button-primary" id="startQuizButton" type="button" disabled>Kerjakan Kuis Kelulusan Bab <span aria-hidden="true">→</span></button><span class="kkm-note">Target kelulusan <strong>80%</strong></span></div>
+				<section class="quiz-area" id="quizArea" hidden aria-labelledby="quizTitle">
+					<div class="quiz-heading"><div><p class="eyebrow eyebrow-dark">CEK PEMAHAMAN</p><h3 id="quizTitle">Kuis kelulusan bab</h3></div><span class="quiz-counter" id="quizCounter">5 soal</span></div>
+					<form id="chapterQuizForm"><div class="quiz-questions" id="quizQuestions"></div><button class="button button-primary quiz-submit" type="submit">Kirim jawaban <span aria-hidden="true">→</span></button></form>
+				</section>
+				<div class="lesson-bottom-nav"><button type="button" class="text-link" id="previousChapterButton" disabled>← Bab sebelumnya</button><button type="button" class="text-link" id="nextChapterButton" disabled>Bab berikutnya →</button></div>
+			</article>
+		</div>
+		<p class="data-status" data-classroom-status role="status" aria-live="polite"></p>
+	</main>
+
+	<dialog class="love-dialog" id="feedbackDialog" aria-labelledby="feedbackTitle">
+		<button class="dialog-x" type="button" data-feedback-close aria-label="Tutup">×</button>
+		<span class="dialog-flower" id="feedbackIcon" aria-hidden="true">♥</span>
+		<p class="eyebrow eyebrow-dark" id="feedbackKicker">HASIL KUIS</p><h2 id="feedbackTitle">Kamu berhasil!</h2>
+		<p class="dialog-message" id="feedbackMessage"></p><div class="dialog-score" id="feedbackScore"></div>
+		<button class="button button-primary dialog-primary" type="button" id="feedbackPrimary">Lanjut belajar</button>
+		<button class="text-link dialog-secondary" type="button" data-feedback-close>Kembali ke materi</button>
+	</dialog>
+	<footer class="site-footer"><span>REVA CPNS CLASSROOM</span><span>Satu bab lebih dekat ke cita-cita <span class="tiny-heart">♥</span></span></footer>
+</body>
+</html>
